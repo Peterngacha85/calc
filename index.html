@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowCalc - Premium Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+    
+    <div class="calculator-container" id="calculatorApp">
+        <div class="calculator-header">
+            <span class="logo">GlowCalc</span>
+            <button id="toggleHistory" class="icon-button" title="View History">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
+            </button>
+        </div>
+        
+        <div class="display-wrapper">
+            <div class="formula-display" id="formula"></div>
+            <div class="input-display" id="display">0</div>
+        </div>
+        
+        <div class="keypad">
+            <button class="key action" data-action="clear" id="key-clear">AC</button>
+            <button class="key action" data-action="backspace" id="key-backspace">⌫</button>
+            <button class="key action" data-action="percent" id="key-percent">%</button>
+            <button class="key operator" data-action="divide" id="key-divide">÷</button>
+            
+            <button class="key number" id="key-7">7</button>
+            <button class="key number" id="key-8">8</button>
+            <button class="key number" id="key-9">9</button>
+            <button class="key operator" data-action="multiply" id="key-multiply">×</button>
+            
+            <button class="key number" id="key-4">4</button>
+            <button class="key number" id="key-5">5</button>
+            <button class="key number" id="key-6">6</button>
+            <button class="key operator" data-action="subtract" id="key-subtract">-</button>
+            
+            <button class="key number" id="key-1">1</button>
+            <button class="key number" id="key-2">2</button>
+            <button class="key number" id="key-3">3</button>
+            <button class="key operator" data-action="add" id="key-add">+</button>
+            
+            <button class="key number double" id="key-0">0</button>
+            <button class="key number" id="key-decimal">.</button>
+            <button class="key equals" data-action="equals" id="key-equals">=</button>
+        </div>
+        
+        <footer class="calculator-footer">
+            &copy; 2026 Fastweb Solutions. All rights reserved.
+        </footer>
+        
+        <!-- Sliding History Panel -->
+        <div class="history-panel" id="historyPanel">
+            <div class="history-header">
+                <h3>History</h3>
+                <button id="clearHistory" class="text-button">Clear</button>
+            </div>
+            <div class="history-list" id="historyList">
+                <div class="empty-history">No history yet</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
